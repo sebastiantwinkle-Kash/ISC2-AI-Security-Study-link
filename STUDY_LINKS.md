@@ -7,6 +7,7 @@ A personal list of study resources for the ISC2 AI Security exam, kept here so i
 
 ## Reference repos
 - isc2aisecurityexam (third-party reference): https://github.com/sebastianmaute/isc2aisecurityexam
+- isc2-ai-security-study-hub (third-party reference): https://github.com/SDSicuritech/isc2-ai-security-study-hub
 
 ## Audio / video
 - YouTube Music study playlist: https://music.youtube.com/playlist?list=PLW9_-IUS-sM0
